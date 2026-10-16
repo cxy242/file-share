@@ -10,5 +10,8 @@
   "dependencies": {
     "express": "^4.21.0",
     "multer": "^1.4.5-lts.1"
+  },
+  "optionalDependencies": {
+    "file-share": "github:cxy242/file-share#15a831b3a3c7da1d4d945fdc8e04e374728a5135"
   }
 }
